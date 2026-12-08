@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cửa hàng – Sợi Nhỏ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+<div id="site-header"></div>
+
+<section class="crumb"><div class="wrap"><h1>Cửa hàng</h1><p><a href="index.html">Trang chủ</a> / Cửa hàng</p></div></section>
+
+<section class="wrap shop">
+  <aside class="filter-box">
+    <h4>Danh mục</h4>
+    <ul id="shop-cats" class="shop-cats"></ul>
+    <h4>Giá tối đa</h4>
+    <input type="range" id="max" min="100000" max="700000" step="10000" value="700000">
+    <p class="range-out">Đến <b id="max-out"></b></p>
+  </aside>
+  <div>
+    <div class="shop-bar">
+      <form id="shop-search" class="shop-search"><input id="q" placeholder="Tìm trong cửa hàng…" aria-label="Tìm kiếm"></form>
+      <span><b id="count">0</b> sản phẩm</span>
+      <label>Sắp xếp
+        <select id="sort"><option value="default">Mặc định</option><option value="asc">Giá thấp → cao</option><option value="desc">Giá cao → thấp</option></select>
+      </label>
+    </div>
+    <div class="grid g3" id="shop-grid"></div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="js/main.js"></script>
+</body>
+</html>

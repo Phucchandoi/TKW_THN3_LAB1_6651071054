@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liên hệ – Sợi Nhỏ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+<section class="crumb"><div class="wrap"><h1>Liên hệ</h1><p><a href="index.html">Trang chủ</a> / Liên hệ</p></div></section>
+<section class="wrap section">
+  <div class="info-cards">
+    <div><b>Điện thoại</b><span>0900 000 000</span></div>
+    <div><b>Địa chỉ</b><span>123 Đường Mẫu, TP. Hồ Chí Minh</span></div>
+    <div><b>Giờ mở cửa</b><span>8:00 – 21:00, Thứ 2 đến Chủ nhật</span></div>
+    <div><b>Email</b><span>hello@soinho.demo</span></div>
+  </div>
+  <div class="contact-grid">
+    <div class="map" role="img" aria-label="Bản đồ minh họa vị trí cửa hàng">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#EFE3D0"/><path d="M0 210 L400 150 M120 0 L170 300 M260 0 L300 300 M0 90 L400 60" stroke="#FBF5EC" stroke-width="14" fill="none"/><path d="M0 210 L400 150 M120 0 L170 300 M260 0 L300 300 M0 90 L400 60" stroke="#E2D2BA" stroke-width="2" fill="none" stroke-dasharray="6 8"/><rect x="190" y="110" width="60" height="40" fill="#DDE6D0"/><rect x="40" y="220" width="70" height="50" fill="#DDE6D0"/><g transform="translate(210 150)"><path d="M0 0 C-20 -26 -22 -52 0 -52 C22 -52 20 -26 0 0Z" fill="#C8553D"/><circle cy="-36" r="7" fill="#FBF5EC"/></g></svg>
+      <span class="map-label">Sợi Nhỏ · 123 Đường Mẫu</span>
+    </div>
+    <form class="ct-form" id="ct-form" novalidate>
+      <h3>Gửi tin nhắn cho shop</h3>
+      <div class="two">
+        <label class="fld">Họ và tên<input id="ct-name" autocomplete="name"><span class="fe" data-for="ct-name"></span></label>
+        <label class="fld">Email<input id="ct-email" type="email" autocomplete="email"><span class="fe" data-for="ct-email"></span></label>
+      </div>
+      <label class="fld">Nội dung<textarea id="ct-msg" rows="5" placeholder="Bạn muốn đặt làm mẫu nào, màu gì, kích thước ra sao?"></textarea><span class="fe" data-for="ct-msg"></span></label>
+      <p class="ok-line" id="ct-ok" hidden>Shop đã nhận được tin nhắn và sẽ phản hồi qua email trong 24 giờ.</p>
+      <button class="btn">Gửi tin nhắn</button>
+    </form>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
